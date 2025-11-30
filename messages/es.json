@@ -267,7 +267,12 @@
       "heroDescription": "20 años de experiencia especializada en obras de infraestructura eléctrica para CFE e industria privada. Expertos en subestaciones, líneas de transmisión hasta 400 KV y fabricación de estructuras metálicas.",
       "mision": "Desarrollar e implementar tecnología de obras de infraestructura eléctrica implementando nuevos métodos en los procesos de obras para la CFE y la industria privada. Cumplir con las necesidades del cliente y anticiparnos a sus exigencias.",
       "vision": "Ser una empresa mexicana líder en el manejo integral de obras de infraestructura eléctrica. Alcanzar un nivel óptimo en recursos humanos y materiales bajo un esquema de calidad, satisfaciendo siempre a nuestros clientes en obras civiles, electromecánicas, pruebas preoperativas, estructuras para subestaciones y líneas de transmisión.",
-      "valores": ["Calidad", "Innovación Tecnológica", "Compromiso", "Seguridad"],
+      "valores": [
+        "Calidad",
+        "Innovación Tecnológica",
+        "Compromiso",
+        "Seguridad"
+      ],
       "services": {
         "substations": "Subestaciones Eléctricas",
         "transmission": "Líneas de Transmisión",
@@ -385,7 +390,12 @@
       "heroDescription": "Somos una empresa de ingeniería especializada en soluciones integrales para el sector industrial y de infraestructura. Nuestro equipo de consultores expertos ofrece servicios de ingeniería, logística y diseño en proyectos complejos.",
       "mision": "Solucionar problemas de ingeniería especializada agregando valor a los procesos de nuestros clientes.",
       "vision": "Ser identificados como la mejor opción en el desarrollo de estudios y soluciones en ingeniería y logística.",
-      "valores": ["Excelencia Técnica", "Integridad", "Innovación", "Compromiso"],
+      "valores": [
+        "Excelencia Técnica",
+        "Integridad",
+        "Innovación",
+        "Compromiso"
+      ],
       "services": {
         "industrial": "Naves Industriales",
         "construction": "Ingeniería de Construcción",
@@ -432,7 +442,12 @@
       "heroDescription": "Más de 20 años de experiencia en construcción civil, mecánica, eléctrica y fotovoltaica. Desarrollamos infraestructura y energía de alta calidad con compromiso hacia la eficiencia, innovación y seguridad.",
       "mision": "Ser líderes en la industria implementando soluciones sustentables e innovadoras en infraestructura y energía.",
       "vision": "Ser el referente líder en infraestructuras, energías renovables y servicios especializados a nivel nacional e internacional.",
-      "valores": ["Innovación", "Sostenibilidad", "Calidad", "Responsabilidad Social"],
+      "valores": [
+        "Innovación",
+        "Sostenibilidad",
+        "Calidad",
+        "Responsabilidad Social"
+      ],
       "services": {
         "civilWorks": "Obras Civiles",
         "electricalWorks": "Obras Eléctricas",
@@ -505,7 +520,12 @@
       "heroDescription": "Empresa joven y dinámica dedicada al desarrollo de proyectos de energía renovable. Especializados en energía eólica, fotovoltaica, sistemas de almacenamiento y manufactura OEM para impulsar la transición energética.",
       "mision": "Impulsar la transición energética mediante el desarrollo de proyectos innovadores de energía renovable que generen impacto positivo en el medio ambiente y la sociedad.",
       "vision": "Ser líderes en América Latina en soluciones integrales de energía renovable, almacenamiento y manufactura especializada para el sector energético.",
-      "valores": ["Sostenibilidad", "Innovación", "Eficiencia Energética", "Compromiso Ambiental"],
+      "valores": [
+        "Sostenibilidad",
+        "Innovación",
+        "Eficiencia Energética",
+        "Compromiso Ambiental"
+      ],
       "services": {
         "windSolar": "Energía Eólica y Fotovoltaica",
         "wind": "Energía Eólica",
@@ -526,13 +546,29 @@
         "sustainableFuture": "Soluciones innovadoras para un futuro sostenible",
         "servicesTitle": "Soluciones Integrales",
         "windEnergy": "Energía Eólica",
-        "windItems": ["Parques eólicos de gran escala", "Turbinas de última generación", "Sistemas de monitoreo inteligente"],
+        "windItems": [
+          "Parques eólicos de gran escala",
+          "Turbinas de última generación",
+          "Sistemas de monitoreo inteligente"
+        ],
         "solarEnergy": "Energía Solar",
-        "solarItems": ["Plantas solares industriales", "Autoconsumo comercial", "Sistemas residenciales"],
+        "solarItems": [
+          "Plantas solares industriales",
+          "Autoconsumo comercial",
+          "Sistemas residenciales"
+        ],
         "storage": "Almacenamiento",
-        "storageItems": ["Baterías ion-litio avanzadas", "Sistemas conectados a red", "Soluciones aisladas"],
+        "storageItems": [
+          "Baterías ion-litio avanzadas",
+          "Sistemas conectados a red",
+          "Soluciones aisladas"
+        ],
         "oem": "Manufactura OEM",
-        "oemItems": ["Equipos originales certificados", "Componentes especializados", "Consultoría técnica integral"],
+        "oemItems": [
+          "Equipos originales certificados",
+          "Componentes especializados",
+          "Consultoría técnica integral"
+        ],
         "environmentalImpact": "Impacto Ambiental Positivo",
         "sustainableFutureDesc": "Cada proyecto contribuye a un futuro más sostenible",
         "capacityInstalled": "MW",
@@ -597,7 +633,16 @@
           "description": "Servicios especializados continuos"
         }
       ],
-      "coverage": ["Altamira", "Monterrey", "Ciudad de México", "Manzanillo", "Mérida", "Mexicali", "Oaxaca", "Hermosillo"],
+      "coverage": [
+        "Altamira",
+        "Monterrey",
+        "Ciudad de México",
+        "Manzanillo",
+        "Mérida",
+        "Mexicali",
+        "Oaxaca",
+        "Hermosillo"
+      ],
       "sections": {
         "ourProposal": "Nuestra Propuesta",
         "expertsMachinery": "Expertos en dar nueva vida a tu maquinaria industrial",
@@ -606,7 +651,12 @@
         "commitment": "Compromiso",
         "commitmentDesc": "Brindamos servicio en sitio con cobertura nacional, llevando soluciones directamente a tu ubicación. Minimizamos tiempos de paro y maximizamos la productividad de tu operación.",
         "ourValues": "Nuestros Valores",
-        "values": ["Calidad", "Confiabilidad", "Profesionalismo", "Servicio"],
+        "values": [
+          "Calidad",
+          "Confiabilidad",
+          "Profesionalismo",
+          "Servicio"
+        ],
         "nationalCoverage": "Cobertura Nacional",
         "bringingServices": "Llevamos nuestros servicios a donde nos necesites",
         "servicesTitle": "Servicios Especializados",
@@ -669,21 +719,48 @@
         "subtitle": "Infraestructura residencial, comercial e industrial - 4C"
       },
       "civilProcess": [
-        { "title": "Planificación y Diseño", "subtitle": "Gestión y Licencias" },
-        { "title": "Preparación del Campo", "subtitle": "Obras Tempranas" },
-        { "title": "Estructuración", "subtitle": "Integración" },
-        { "title": "Acabado / Puesta en Servicio", "subtitle": "Inspección y Funcionalidad" },
-        { "title": "Finalización y Entrega", "subtitle": "Post-construcción" }
+        {
+          "title": "Planificación y Diseño",
+          "subtitle": "Gestión y Licencias"
+        },
+        {
+          "title": "Preparación del Campo",
+          "subtitle": "Obras Tempranas"
+        },
+        {
+          "title": "Estructuración",
+          "subtitle": "Integración"
+        },
+        {
+          "title": "Acabado / Puesta en Servicio",
+          "subtitle": "Inspección y Funcionalidad"
+        },
+        {
+          "title": "Finalización y Entrega",
+          "subtitle": "Post-construcción"
+        }
       ],
       "mechanicalElectrical": {
         "title": "Obras Electromecánicas",
         "description": "Montaje de equipos, interconexión de sistemas, instalación de tableros y puesta en operación de subestaciones eléctricas completas."
       },
       "electroProcess": [
-        { "title": "Planificación y Diseño", "subtitle": "Análisis técnico inicial" },
-        { "title": "Ejecución de Campo", "subtitle": "Instalación de equipos" },
-        { "title": "Supervisión y Control", "subtitle": "Monitoreo de calidad" },
-        { "title": "Entrega y Mantenimiento", "subtitle": "Puesta en marcha" }
+        {
+          "title": "Planificación y Diseño",
+          "subtitle": "Análisis técnico inicial"
+        },
+        {
+          "title": "Ejecución de Campo",
+          "subtitle": "Instalación de equipos"
+        },
+        {
+          "title": "Supervisión y Control",
+          "subtitle": "Monitoreo de calidad"
+        },
+        {
+          "title": "Entrega y Mantenimiento",
+          "subtitle": "Puesta en marcha"
+        }
       ],
       "highVoltageInfra": {
         "title": "Infraestructura Eléctrica de Alta Tensión",
@@ -697,13 +774,34 @@
         ]
       },
       "imbarProcess": [
-        { "title": "Ingeniería", "subtitle": "Diseño y planeación eléctrica" },
-        { "title": "Fabricación", "subtitle": "Estructuras metálicas en planta" },
-        { "title": "Galvanizado y LAPEM", "subtitle": "Certificación de calidad" },
-        { "title": "Obra Civil", "subtitle": "Cimentaciones y estructuras" },
-        { "title": "Obra Electromecánica", "subtitle": "Montaje de equipos" },
-        { "title": "Pruebas Preoperativas", "subtitle": "Verificación técnica" },
-        { "title": "Puesta en Servicio", "subtitle": "Energización y entrega" }
+        {
+          "title": "Ingeniería",
+          "subtitle": "Diseño y planeación eléctrica"
+        },
+        {
+          "title": "Fabricación",
+          "subtitle": "Estructuras metálicas en planta"
+        },
+        {
+          "title": "Galvanizado y LAPEM",
+          "subtitle": "Certificación de calidad"
+        },
+        {
+          "title": "Obra Civil",
+          "subtitle": "Cimentaciones y estructuras"
+        },
+        {
+          "title": "Obra Electromecánica",
+          "subtitle": "Montaje de equipos"
+        },
+        {
+          "title": "Pruebas Preoperativas",
+          "subtitle": "Verificación técnica"
+        },
+        {
+          "title": "Puesta en Servicio",
+          "subtitle": "Energización y entrega"
+        }
       ],
       "manufacturing": {
         "title": "Capacidad de Manufactura Propia",
@@ -999,7 +1097,11 @@
         "tagline": "20+ años de experiencia",
         "href": "/empresas/4C",
         "color": "#000C47",
-        "highlights": ["Obras Civiles", "Obras Eléctricas", "Proyectos Fotovoltaicos"]
+        "highlights": [
+          "Obras Civiles",
+          "Obras Eléctricas",
+          "Proyectos Fotovoltaicos"
+        ]
       },
       {
         "key": "nucleo",
@@ -1009,7 +1111,11 @@
         "tagline": "Empresa joven e innovadora",
         "href": "/empresas/nucleo-energy",
         "color": "#10B981",
-        "highlights": ["Energía Eólica", "Energía Solar", "Almacenamiento (SAE)"]
+        "highlights": [
+          "Energía Eólica",
+          "Energía Solar",
+          "Almacenamiento (SAE)"
+        ]
       },
       {
         "key": "imbar",
@@ -1019,7 +1125,11 @@
         "tagline": "20 años especializados",
         "href": "/empresas/imbar",
         "color": "#1E40AF",
-        "highlights": ["Subestaciones 400 KV", "Fabricación 700 Ton/mes", "Certificación LAPEM"]
+        "highlights": [
+          "Subestaciones 400 KV",
+          "Fabricación 700 Ton/mes",
+          "Certificación LAPEM"
+        ]
       },
       {
         "key": "gerd",
@@ -1029,7 +1139,12 @@
         "tagline": "5 años de especialización",
         "href": "/empresas/gerd",
         "color": "#1F2937",
-        "highlights": ["Naves Industriales", "Infraestructura", "Telecomunicaciones", "Minería"]
+        "highlights": [
+          "Naves Industriales",
+          "Infraestructura",
+          "Telecomunicaciones",
+          "Minería"
+        ]
       },
       {
         "key": "reccmaq",
@@ -1039,7 +1154,11 @@
         "tagline": "18+ años de trayectoria",
         "href": "/empresas/reccmaq2",
         "color": "#DC2626",
-        "highlights": ["Reconstrucción", "Mantenimiento", "Cobertura Nacional"]
+        "highlights": [
+          "Reconstrucción",
+          "Mantenimiento",
+          "Cobertura Nacional"
+        ]
       }
     ]
   },
@@ -1179,7 +1298,12 @@
   "ProjectsData": {
     "pageTitle": "Proyectos Destacados",
     "pageDescription": "Descubre algunos de nuestros proyectos más importantes",
-    "categories": ["Todos", "Energía Fotovoltaica", "Transmisión Eléctrica", "Obra Civil"],
+    "categories": [
+      "Todos",
+      "Energía Fotovoltaica",
+      "Transmisión Eléctrica",
+      "Obra Civil"
+    ],
     "projects": [
       {
         "id": "1",
@@ -1281,7 +1405,7 @@
         "client": "China Energy",
         "category": "Energía Fotovoltaica",
         "scope": "Gran Escala",
-        "image": "/paneles.jpg",
+        "image": "https://res.cloudinary.com/dluzxwzba/image/upload/v1761789231/MuchosPaneles_pzogla.jpg",
         "description": "Proyecto integral de mecánica eléctrica para uno de los parques solares más importantes del noroeste de México. Implementación de tecnología de punta en generación fotovoltaica.",
         "highlights": [
           "Instalación de infraestructura eléctrica completa",
